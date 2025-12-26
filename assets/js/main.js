@@ -16,7 +16,7 @@ const methodOne = (arr) => {
 
         // exit with palindrome word
         if (reversedWord === singleWord.toLocaleLowerCase()) {
-            console.log('Palindrom word is identified in method 1,' + singleWord);
+            console.log('Palindrome word is identified in method 1,' + singleWord);
         }
     }
 };
@@ -31,7 +31,7 @@ const methodTwo = (arr) => {
         let reversedWord = singleWord.toLocaleLowerCase().split("").reverse().join().replaceAll(',', '');
 
         if (reversedWord === singleWord.toLocaleLowerCase()) {
-            console.log('Palindrom word is identified in method 2,' + singleWord);
+            console.log('Palindrome word is identified in method 2,' + singleWord);
         }
     }
 };
@@ -52,7 +52,7 @@ const methodThree = (arr) => {
         }
 
         if (reversedWord === singleWord.toLocaleLowerCase()) {
-            console.log('Palindrom word is identified in method 3,' + singleWord);
+            console.log('Palindrome word is identified in method 3,' + singleWord);
         }
 
         i++;
